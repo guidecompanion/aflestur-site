@@ -281,3 +281,49 @@ a:focus-visible, summary:focus-visible {
   .hero-bullets { font-size: .85rem; margin-block: .65rem; }
   .hero .btn-primary { min-height: 42px; padding: .55rem 1rem; }
 }
+
+.about-copy { max-width: 70ch; }
+.about-copy p + p { margin-top: .7rem; }
+.about-name { font-weight: 650; }
+.about-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+  margin-top: 1.3rem;
+}
+.about-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: .55rem;
+}
+.inquiry-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1.5rem 3rem; }
+.inquiry-intro p { margin: .65rem 0 1rem; max-width: 34ch; }
+.contact-link { display: block; width: fit-content; margin-top: .55rem; }
+.inquiry-form:not([hidden]) { display: grid; align-content: start; gap: .32rem; }
+.inquiry-form label { font-weight: 650; }
+.inquiry-form label span, .form-note { color: #465667; font-size: .9rem; font-weight: 400; }
+.inquiry-form input, .inquiry-form select {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: .64rem .7rem;
+  margin-bottom: .48rem;
+  background-color: white;
+  border: 1px solid #8799a7;
+  border-radius: .4rem;
+  color: var(--ink);
+  font: inherit;
+}
+.inquiry-form .btn-primary { border: 0; font: inherit; font-weight: 700; justify-self: start; cursor: pointer; }
+.inquiry-form :focus-visible { outline: 3px solid #bd5900; outline-offset: 2px; }
+.form-note { margin-top: .25rem; }
+@media (max-width: 700px) {
+  .inquiry-card { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .about-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-photos img:first-child { grid-column: 1 / -1; }
+}
