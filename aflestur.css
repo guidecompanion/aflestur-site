@@ -195,6 +195,20 @@ a:focus-visible, summary:focus-visible {
 .rate-table th { text-align: left; font-weight: 500; }
 .rate-table td { text-align: right; padding-left: .65rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rate-link { color: #904100; font-weight: 650; text-underline-offset: 3px; }
+.rate-table thead th { font-weight: 650; }
+.rate-table thead th + th { text-align: right; white-space: nowrap; }
+.rate-table td:last-child { font-weight: 500; }
+@media (max-width: 860px) {
+  .pricing-tables { grid-template-columns: 1fr; }
+}
+@media (max-width: 430px) {
+  .rate-table { font-size: .875rem; }
+  .rate-table td { padding-left: .3rem; }
+  .rate-table th[scope="row"] { overflow-wrap: anywhere; }
+}
+@media (max-width: 520px) {
+  .travel-rate span { grid-column: 1 / -1; }
+}
 .travel-rate { display: grid; grid-template-columns: 1fr auto; gap: .15rem 1rem; padding: .85rem 1rem; margin-block: 1.3rem 1rem; border-radius: .6rem; background: #edf2f6; }
 .travel-rate p { grid-column: 1 / -1; }
 .legal details { padding: 1rem 0; border-bottom: 1px solid #dce2ea; }
